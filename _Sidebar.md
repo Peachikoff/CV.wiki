@@ -1,6 +1,8 @@
-Hello, here are:
+Here are:
 
 My Path
+
+My Education
 
 My Results
 
