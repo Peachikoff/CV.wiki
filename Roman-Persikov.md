@@ -4,17 +4,39 @@ Phone/Telegram/Viber: +375 29 5596677
 
 Email: Twistedpeach@gmail.com
 
-Skype: roman.persikov 
+Skype: roman.persikov
 
-SUMMARY
+# SUMMARY
+
+**En Bref**
+
 Technical Writer with BA experience and skills. 
-7-year technical communications experience on diverse projects and overall 15 years in the IT industry.
-Highly motivated technical writer with demonstrated record of producing diverse content for various business needs. Skills for creation of wide-ranging content for different audiences: users, admins, developers. In addition, I am highly skilled in the corroboration side of the technical communication activities.
-Solid analytical skills paired with the sharp mind allow me to seek out various approaches and make decisions that deliver top-notch solutions in precise alignment with customer’s requirements. 
-Here’s what I‘m good at: eliciting information, analyzing it, determining the problem and creating formal and informal documents to support product design (conceptual descriptions, visions), development and testing (specifications, user stories), deployment and post-deployment activities (manuals, policies).
+
+8 years of technical communications expertise on diverse projects and overall 18 years in the ITC industry.
+
+**Some More Words Here**
+
+I am a highly motivated professional with demonstrated record of producing diverse content for various business needs. 
+
+Possess skills for creation of wide-ranging content for different audiences: users, admins, developers. In addition, I am highly skilled in the corroboration side of the technical communication activities.
+
+Solid analytical skills paired with the sharp mind allow me to seek out various approaches and make decisions that deliver top-notch solutions in precise alignment with customer’s requirements.
+
+## Here’s what I‘m good at:
+
+* eliciting information
+* analyzing it
+* determining the problem
+* creating formal and informal documents to support product design
+* developing and testing specifications, user stories, etc. 
+* deployment and post-deployment activities such as manuals or policies
+
 As a perfectionist, I guarantee high-quality content, professional formatting, screenshots, logical structure, correct style and grammar. 
-WORK EXPERIENCE
+
+## WORK EXPERIENCE
+
 WORKFUSION
+
 Technical Writer Mar 2018 – August 2019
 •	Creating release notes
 •	Creating slide decks, case studies, whitepapers
