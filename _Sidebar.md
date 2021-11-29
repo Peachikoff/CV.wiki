@@ -4,7 +4,7 @@ My Path
 
 My Education
 
-My Results
+My Achievements
 
 My Dreams
 
