@@ -1,1 +1,5 @@
-https://pbs.twimg.com/media/FFOEyOoXEAgKMGh?format=jpg&name=4096x4096
+Phone/Telegram/Viber: +375 29 5596677
+
+Email: Twistedpeach@gmail.com
+
+Skype: roman.persikov
