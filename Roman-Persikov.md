@@ -16,7 +16,7 @@ Here is my mind:
 
 Technical Writer with BA experience and skills. 
 
-8 years of technical communications expertise on diverse projects and overall 18 years in the ITC industry.
+8 years of technical communications expertise on diverse projects and overall 18 years in the IT industry.
 
 **Some More Bragging That You Will Most Likely Scroll Over**
 
