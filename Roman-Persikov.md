@@ -14,7 +14,7 @@ Technical Writer with BA experience and skills.
 
 8 years of technical communications expertise on diverse projects and overall 18 years in the ITC industry.
 
-**Some More Words Here**
+**Some More Bragging That You Will Most Likely Scroll Over**
 
 I am a highly motivated professional with demonstrated record of producing diverse content for various business needs. 
 
@@ -22,40 +22,43 @@ Possess skills for creation of wide-ranging content for different audiences: use
 
 Solid analytical skills paired with the sharp mind allow me to seek out various approaches and make decisions that deliver top-notch solutions in precise alignment with customer’s requirements.
 
-## Here’s what I‘m good at:
+## Here's what I'm good at:
 
 * eliciting information
 * analyzing it
 * determining the problem
 * creating formal and informal documents to support product design
 * developing and testing specifications, user stories, etc. 
-* deployment and post-deployment activities such as manuals or policies
 
 As a perfectionist, I guarantee high-quality content, professional formatting, screenshots, logical structure, correct style and grammar. 
 
 ## WORK EXPERIENCE
 
-WORKFUSION
+### WORKFUSION
 
 Technical Writer Mar 2018 – August 2019
-•	Creating release notes
-•	Creating slide decks, case studies, whitepapers
-•	Creating demo scripts and video materials for the pre-sales team
-•	Assistance with creating product training courses
-EPAM SYSTEMS
-Technical Writer / Business Analyst Oct 2013 – Mar 2018
+
+Created release notes
+Created slide decks, case studies, whitepapers
+Created demo scripts and video materials for the pre-sales team
+Assisted with creating product training courses
+
+### EPAM SYSTEMS
+
+*Technical Writer / Business Analyst* Oct 2013 – Mar 2018
 
 Technical Writing:
-•	User and admin guides creation
-•	User workflows creation
-•	Created and conducted a series of trainings for end users
-•	Project knowledge base management and improvement
-•	Created a user guide for EPAM CRM users
-•	Created AM/SM training modules for the Adaptation Portal
-•	Reviewed and updated the existing project documentation (SRS) according to the current system functionality
-•	Created new structure for the SRS in Confluence
-•	Created a package of project documentation including deployment guides, system architecture, specifications, etc.
-•	Creating a user guide for helpdesk operators
+
+* •	User and admin guides creation
+* •	User workflows creation
+* •	Created and conducted a series of trainings for end users
+* •	Project knowledge base management and improvement
+* •	Created a user guide for EPAM CRM users
+* •	Created AM/SM training modules for the Adaptation Portal
+* •	Reviewed and updated the existing project documentation (SRS) according to the current system functionality
+* •	Created new structure for the SRS in Confluence
+* •	Created a package of project documentation including deployment guides, system architecture, specifications, etc.
+* •	Creating a user guide for helpdesk operators
 Business Analysis:
 •	Requirements gathering, management and elicitation
 •	User story, use case and business scenario creation
