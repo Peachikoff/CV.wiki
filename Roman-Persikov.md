@@ -1,4 +1,4 @@
-Hey there! My name is Roman Persikov and this is my CV site, as you may have guessed.
+Hey there! My name is Roman Persikov and this is my CVwiki, as you may have guessed.
 
 Welcome.
 
@@ -28,11 +28,11 @@ Solid analytical skills paired with the sharp mind allow me to seek out various 
 
 ## Here's what I'm good at:
 
-* eliciting information
-* analyzing it
-* determining the problem
-* creating formal and informal documents to support product design
-* developing and testing specifications, user stories, etc. 
+* Eliciting information
+* Analyzing it
+* Determining the problem
+* Creating formal and informal documents to support product design
+* Developing and testing specifications, user stories, etc. 
 
 As a perfectionist, I guarantee high-quality content, professional formatting, screenshots, logical structure, correct style and grammar. 
 
@@ -53,68 +53,88 @@ Assisted with creating product training courses
 
 Technical Writing:
 
-* •	User and admin guides creation
-* •	User workflows creation
-* •	Created and conducted a series of trainings for end users
-* •	Project knowledge base management and improvement
-* •	Created a user guide for EPAM CRM users
-* •	Created AM/SM training modules for the Adaptation Portal
-* •	Reviewed and updated the existing project documentation (SRS) according to the current system functionality
-* •	Created new structure for the SRS in Confluence
-* •	Created a package of project documentation including deployment guides, system architecture, specifications, etc.
-* •	Creating a user guide for helpdesk operators
+* User and admin guides creation
+* User workflows creation
+* Created and conducted a series of trainings for end users
+* Project knowledge base management and improvement
+* Created a user guide for EPAM CRM users
+* Created AM/SM training modules for the Adaptation Portal
+* Reviewed and updated the existing project documentation (SRS) according to the current system functionality
+* Created new structure for the SRS in Confluence
+* Created a package of project documentation including deployment guides, system architecture, specifications, etc.
+* Creating a user guide for helpdesk operators
+
 Business Analysis:
-•	Requirements gathering, management and elicitation
-•	User story, use case and business scenario creation
-•	Involvement in project processes development and improvement
-•	Introduced to SCRUM processes and mastering
-•	Retrospectively create functional specifications for the web portal
-•	Setup communication between EPAM’s team and numerous Dev/QA/Management teams of the customer
-•	Got introduced to the basics of manual QA processes, test plan and test case creation, test management systems (EPAM’s homegrown system, Zephyr)
-•	EPAM BA Training and Mentoring program Jan 2017 – Mar 2017
-CTDEV
+Requirements gathering, management and elicitation
+User story, use case and business scenario creation
+Involvement in project processes development and improvement
+Introduced to SCRUM processes and mastering
+Retrospectively create functional specifications for the web portal
+Setup communication between EPAM’s team and numerous Dev/QA/Management teams of the customer
+Got introduced to the basics of manual QA processes, test plan and test case creation, test management systems (EPAM’s homegrown system, Zephyr)
+EPAM BA Training and Mentoring program Jan 2017 – Mar 2017
+
+## CTDEV
+
 Technical Writer Feb 2012 – Oct 2013
+
 Responsibilities: 
 •	Development of user and project documentation 
 •	Managing corporate knowledge base 
 •	Managing translations (RU/DE/FR/IT/TR/ES)
-FREELANCER 
+## FREELANCER 
+
 SEO / Marketing Aug 2009 – Feb 2012 
+
 Responsibilities: 
-•	Online marketing consultant
-•	Translator (RU->EN; EN->RU; DE->RU; DE->EN) 
-•	Copywriting
-SOCIAL2B
+Online marketing consultant
+Translator (RU->EN; EN->RU; DE->RU; DE->EN) 
+Copywriting
+
+## SOCIAL2B
+
 Advisor / Marketing consultant Aug 2009 – Feb 2011
+
 Responsibilities: 
-•	Online marketing strategy development and consulting
-•	Project coordination
-•	Business development
-EPAM SYSTEMS
+Online marketing strategy development and consulting
+Project coordination
+Business development
+
+## EPAM SYSTEMS
+
 SEO / Marketing Apr-2007 – Jul-2009
-Responsibilities: 
-•	Web promotion and SEO of all corporate websites
-•	CI activities
-•	Sales support
-•	Email & SEM campaigns management
-•	Creating a functional specification for an internal project, managing the project and the development team
 
-MOVEYOURWEB (CURRENTLY APALON)
+Responsibilities:
+
+Web promotion and SEO of all corporate websites
+CI activities
+Sales support
+Email & SEM campaigns management
+Creating a functional specification for an internal project, managing the project and the development team
+
+## MOVEYOURWEB (CURRENTLY APALON)
+
 Project Manager May 2006 – March 2007
+
 Responsibilities: 
-•	Managing web development team
-•	Communication and customer support
-•	Quality assurance
+
+Managing web development team
+Communication and customer support
+Quality assurance
+
 SEO manager / Team coordinator Sep 2005 – May 2006
+
 Responsibilities: 
-•	Managing SEO team
-•	Customer support
-•	Mentoring junior SEO managers
-•	R&D of new SEO technologies
 
-FREELANCE TRANSLATOR 2000 – 2011
+Managing SEO team
+Customer support
+Mentoring junior SEO managers
+R&D of new SEO technologies
 
-EDUCATION
+## FREELANCE TRANSLATOR 2000 – 2011
+
+# EDUCATION
+
 •	2000 – 2007 MSLU, English language faculty.
 •	1991 – 2000 Special Linguistic School #64, Minsk.
 
