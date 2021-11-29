@@ -1,10 +1,14 @@
+Hey there! My name is Roman Persikov and this is my CV site, as you may have guessed.
 
+Welcome.
 
-Phone/Telegram/Viber: +375 29 5596677
+Here is my mind:
 
-Email: Twistedpeach@gmail.com
+![Here is my mind](https://downloader.disk.yandex.ru/preview/9214febfe60db697c4f5b182912075f8fbff3101b5fda83ae9a159064e6863ce/61a4e984/GvjjVnj5yF5NKP0SCibN_UkBES8Gobuyq2j5Lpd63JFdaX8KoQga3lSSJAXLYJ7Xm96Rj8o6D576bby93ytXyA%3D%3D?uid=0&filename=DSC_9213.JPG&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v2&size=1578x690)
 
-Skype: roman.persikov
+*And I can borrow it to you, for a price.
+
+![And I can borrow it to you](https://downloader.disk.yandex.ru/preview/480febe7fa288c172bc08e1fe93c97330af9a0d81281958b34c4e3be6e670b0f/61a4e984/Z_biLY7wCPb0sUP2wU2GbRzBiABMpXi-rbD_hqJRC-ZZhYrgyl2ggzJnOFRYPE8R8XVjFPvgrls6_z1FiMFK3A%3D%3D?uid=0&filename=DSC_9217.JPG&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v2&size=1578x690)
 
 # SUMMARY
 
