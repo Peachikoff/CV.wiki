@@ -6,9 +6,9 @@ Here is my mind:
 
 ![Here is my mind](https://downloader.disk.yandex.ru/preview/9214febfe60db697c4f5b182912075f8fbff3101b5fda83ae9a159064e6863ce/61a4e984/GvjjVnj5yF5NKP0SCibN_UkBES8Gobuyq2j5Lpd63JFdaX8KoQga3lSSJAXLYJ7Xm96Rj8o6D576bby93ytXyA%3D%3D?uid=0&filename=DSC_9213.JPG&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v2&size=1578x690)
 
-*And I can borrow it to you, for a price.
+*And I can lend it to you, for a price.
 
-![And I can borrow it to you](https://downloader.disk.yandex.ru/preview/480febe7fa288c172bc08e1fe93c97330af9a0d81281958b34c4e3be6e670b0f/61a4e984/Z_biLY7wCPb0sUP2wU2GbRzBiABMpXi-rbD_hqJRC-ZZhYrgyl2ggzJnOFRYPE8R8XVjFPvgrls6_z1FiMFK3A%3D%3D?uid=0&filename=DSC_9217.JPG&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v2&size=1578x690)
+![And I can lend it to you](https://downloader.disk.yandex.ru/preview/480febe7fa288c172bc08e1fe93c97330af9a0d81281958b34c4e3be6e670b0f/61a4e984/Z_biLY7wCPb0sUP2wU2GbRzBiABMpXi-rbD_hqJRC-ZZhYrgyl2ggzJnOFRYPE8R8XVjFPvgrls6_z1FiMFK3A%3D%3D?uid=0&filename=DSC_9217.JPG&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v2&size=1578x690)
 
 # SUMMARY
 
@@ -18,13 +18,14 @@ Technical Writer with BA experience and skills.
 
 8 years of technical communications expertise on diverse projects and overall 18 years in the IT industry.
 
-**Some More Bragging That You Will Most Likely Scroll Over**
+**Some More Bragging That You Will Most Likely Scroll Through**
 
 I am a highly motivated professional with demonstrated record of producing diverse content for various business needs. 
 
 Possess skills for creation of wide-ranging content for different audiences: users, admins, developers. In addition, I am highly skilled in the corroboration side of the technical communication activities.
 
 Solid analytical skills paired with the sharp mind allow me to seek out various approaches and make decisions that deliver top-notch solutions in precise alignment with customer’s requirements.
+If you did not scroll that fast, I would add that I am a generally pleasant person, very empathetic, caring, but there is catch: an extremely dark sense of humor.
 
 ## Here's what I'm good at:
 
